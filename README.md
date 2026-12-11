@@ -1,5 +1,8 @@
 # 砚台 · 社区
 
+> Community space for Inkstone plugin developers.
+> Docs are Chinese-only for now: https://inkstone.dhr2333.cn/docs/plugin/
+
 插件开发者提问、报缺口、纠文档的地方。Issue 与 Discussion 是唯一记录：IM 群和私信里的结论不算数，会丢。
 
 ## 先选入口
