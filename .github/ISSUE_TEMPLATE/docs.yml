@@ -1,0 +1,36 @@
+name: 文档纠错
+description: 页面写错了、缺了一步，或和契约对不上
+title: "[文档] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        契约以文档站与 JSON Schema 为准；页面与契约冲突时，指出哪边是对的。
+  - type: input
+    id: page
+    attributes:
+      label: 页面地址
+      description: 文档站链接；带锚点更好。
+      placeholder: https://inkstone.dhr2333.cn/docs/plugin/guides/extension-points/
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: 哪里不对
+      description: 原句或链接到的契约字段，说明为什么错。
+    validations:
+      required: true
+  - type: textarea
+    id: right
+    attributes:
+      label: 正确说法与依据
+      description: 依据优先给 schema、类型声明或实测输出。
+    validations:
+      required: true
+  - type: input
+    id: app-version
+    attributes:
+      label: 应用版本
+      description: 只有与运行时行为有关时填。
+      placeholder: 0.1.3

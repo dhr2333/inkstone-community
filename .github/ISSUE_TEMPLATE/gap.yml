@@ -1,0 +1,64 @@
+name: 能力缺口
+description: 缺一个扩展点、权限或布局能力；现有路径不够用
+title: "[缺口] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        缺口只有登记成 Issue 才会进决策。请先说明现有路径为什么不成立，而不是只写想要的接口。
+  - type: textarea
+    id: need
+    attributes:
+      label: 缺什么
+      description: 一句话说明要完成的功能，以及它需要什么能力。
+    validations:
+      required: true
+  - type: textarea
+    id: workaround
+    attributes:
+      label: 现在怎么绕
+      description: 用了哪个替代（改写 DOM、注册主视图、离线包……），哪里会坏。
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: 为什么现有路径不够
+      description: 对照文档的扩展点与能力矩阵，指出哪一条挡住你；附链接。
+    validations:
+      required: true
+  - type: textarea
+    id: shape
+    attributes:
+      label: 期望的接口形状
+      description: 可选。命令、字段或视图位置，不需要写成完整设计。
+  - type: textarea
+    id: impact
+    attributes:
+      label: 影响面
+      description: 谁会用到；绕不过去时你的插件只能怎样。
+  - type: input
+    id: app-version
+    attributes:
+      label: 应用版本
+      placeholder: 0.1.3
+    validations:
+      required: true
+  - type: input
+    id: api-version
+    attributes:
+      label: manifest 的 apiVersion
+      placeholder: "1"
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: 平台
+      options:
+        - Linux
+        - Windows
+        - Android
+        - 其他
+    validations:
+      required: true

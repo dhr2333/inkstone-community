@@ -1,0 +1,62 @@
+name: 提问
+description: 用法、语义或报错对不上——卡住的地方
+title: "[提问] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        不要贴账本原文、真实金额或账户名；复现用最小构造。
+  - type: textarea
+    id: goal
+    attributes:
+      label: 想做什么
+      description: 一句话说明目标，不必先给方案。
+      placeholder: 我想在校准提交后拿到这次写入的条目。
+    validations:
+      required: true
+  - type: textarea
+    id: blocker
+    attributes:
+      label: 卡在哪一步
+      description: 附最小代码片段或命令；不要贴整个项目。
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期望什么
+      description: 文档或契约里你是这么理解的，给出链接或原句。
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: 实际发生什么
+      description: 错误码放第一行，后接日志或现象。
+    validations:
+      required: true
+  - type: input
+    id: app-version
+    attributes:
+      label: 应用版本
+      placeholder: 0.1.3
+    validations:
+      required: true
+  - type: input
+    id: api-version
+    attributes:
+      label: manifest 的 apiVersion
+      placeholder: "1"
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: 平台
+      options:
+        - Linux
+        - Windows
+        - Android
+        - 其他
+    validations:
+      required: true
